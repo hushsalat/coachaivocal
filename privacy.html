@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Coach AI-Vocal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html"><span class="dot"></span>Coach AI-Vocal</a>
+    </header>
+
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : 24 mai 2026</p>
+
+    <p>Coach AI-Vocal (« nous », « l'app ») respecte ta vie privée. Cette politique explique quelles données on collecte, pourquoi, et tes droits dessus.</p>
+
+    <h2>1. Données qu'on collecte</h2>
+    <p><strong>Au compte (création obligatoire)</strong></p>
+    <ul>
+      <li><strong>Email</strong> : pour t'identifier et envoyer un éventuel email de réinitialisation de mot de passe.</li>
+      <li><strong>Mot de passe</strong> : stocké haché côté Supabase Auth (jamais en clair).</li>
+      <li><strong>Nom complet</strong> (optionnel) : si tu le fournis à l'inscription ou via l'écran « Mon profil ». Affiché uniquement à toi.</li>
+    </ul>
+    <p><strong>Pendant l'usage</strong></p>
+    <ul>
+      <li><strong>Sessions</strong> : pour chaque enregistrement, on stocke la date, le scénario choisi, la durée, le fichier audio (jusqu'à 3 min), la transcription texte, et le feedback IA.</li>
+      <li><strong>Préférences</strong> : objectif d'onboarding, rappel quotidien, langue d'analyse, etc. Stockées localement et/ou sur ton compte.</li>
+    </ul>
+    <p><strong>Diagnostics (optionnel)</strong></p>
+    <ul>
+      <li><strong>Sentry</strong> : si activé, on remonte les crashs et erreurs anonymisés pour corriger les bugs (pas de contenu audio ni transcription).</li>
+      <li><strong>PostHog</strong> : si activé, on mesure les évènements d'usage agrégés pour comprendre comment l'app est utilisée.</li>
+    </ul>
+
+    <h2>2. Comment on utilise tes données</h2>
+    <ul>
+      <li><strong>Pour faire fonctionner l'app</strong> : transcription Whisper + analyse IA (Llama). Les transcriptions et fichiers audio passent par ces services le temps du traitement.</li>
+      <li><strong>Pour améliorer l'app</strong> : analyse agrégée des stats d'usage.</li>
+      <li><strong>JAMAIS</strong> pour de la publicité, de la revente, ou un partage à un tiers marketing.</li>
+    </ul>
+
+    <h2>3. Où vivent tes données</h2>
+    <ul>
+      <li><strong>Supabase</strong> (Irlande — UE) : base de données, stockage audio, authentification.</li>
+      <li><strong>Groq</strong> (US) : transcription Whisper et analyse Llama. Les données ne sont pas conservées au-delà du traitement.</li>
+      <li><strong>Sentry / PostHog</strong> (si activés) : région UE.</li>
+    </ul>
+
+    <h2>4. Tes droits</h2>
+    <ul>
+      <li><strong>Accès / export</strong> : exporte toutes tes données depuis Réglages → Exporter mes données (JSON).</li>
+      <li><strong>Rectification</strong> : édite ton nom depuis l'écran « Mon profil ».</li>
+      <li><strong>Suppression</strong> : depuis Réglages → Supprimer mon compte, ou par email. On confirme sous 30 jours, conformément au RGPD.</li>
+      <li><strong>Portabilité</strong> : le JSON exporté est dans un format standard, réutilisable.</li>
+    </ul>
+
+    <h2>5. Cookies / tracking</h2>
+    <p>L'app mobile n'utilise pas de cookies. Aucun pixel publicitaire, aucun tracker tiers en dehors des outils internes (Sentry / PostHog si activés).</p>
+
+    <h2>6. Modifications</h2>
+    <p>Si on modifie cette politique, on notifie via l'app et par email.</p>
+
+    <h2>7. Contact</h2>
+    <p><a href="mailto:coachaivocal@gmail.com">coachaivocal@gmail.com</a></p>
+
+    <footer>
+      © 2026 Coach AI-Vocal · <a href="index.html">Accueil</a> · <a href="terms.html">Conditions d'utilisation</a>
+    </footer>
+  </div>
+</body>
+</html>
